@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pila's Sportfishing | Pesca y experiencias en Ensenada</title>
+  <meta name="description" content="Demostración del sitio de Pila's Sportfishing: pesca deportiva, avistamiento de ballenas y paseos por la bahía en Ensenada, Baja California.">
+  <meta name="theme-color" content="#021a2d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&amp;family=Inter:wght@400;500;600;700&amp;family=Permanent+Marker&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="top">
+    <a class="logo" href="#inicio" aria-label="Pila's Sportfishing, inicio">
+      <img src="assets/nuevas/logo.png" alt="Pila's Sportfishing" width="2014" height="780">
+    </a>
+    <button class="hamb" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+      <span aria-hidden="true">☰</span>
+    </button>
+    <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+      <ul>
+        <li><a class="is-active" href="#inicio" aria-current="true">Inicio</a></li>
+        <li><a href="#experiencias">Experiencias</a></li>
+        <li><a href="#flota">Flota</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+      </ul>
+    </nav>
+    <a class="orange header-cta" href="#reserva">Reservar</a>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <img class="hero-bg" src="assets/nuevas/hero.png" alt="Lancha de pesca deportiva con tripulación a bordo al atardecer frente a la costa de Ensenada" width="1821" height="864" fetchpriority="high">
+      <div class="hero-fade"></div>
+      <div class="hero-copy">
+        <p class="over">Ensenada · Baja California</p>
+        <h1 id="hero-title">Donde empieza<br><span>la aventura</span></h1>
+        <p class="hero-lede">Pesca deportiva, avistamiento de ballenas y paseos por la Bahía de Todos Santos. Compara las experiencias y arma una salida de ejemplo.</p>
+        <div class="actions">
+          <a class="orange" href="#reserva">Planear mi viaje</a>
+          <a class="outline" href="#experiencias">Comparar experiencias</a>
+        </div>
+        <p class="hero-note">Sitio de demostración: los datos de viaje son ejemplos.</p>
+      </div>
+    </section>
+
+    <section class="services" aria-labelledby="services-title">
+      <h2 class="visually-hidden" id="services-title">Tipos de experiencia</h2>
+      <article>
+        <p class="service-num" aria-hidden="true">01</p>
+        <h3>Pesca deportiva</h3>
+        <p>Atún, dorado y marlín, según temporada y condiciones del mar.</p>
+      </article>
+      <article>
+        <p class="service-num" aria-hidden="true">02</p>
+        <h3>Avistamiento de ballenas</h3>
+        <p>Salidas de temporada para observar la vida marina con guía.</p>
+      </article>
+      <article>
+        <p class="service-num" aria-hidden="true">03</p>
+        <h3>Paseos por la bahía</h3>
+        <p>Recorridos panorámicos para conocer la costa de Ensenada.</p>
+      </article>
+      <article>
+        <p class="service-num" aria-hidden="true">04</p>
+        <h3>Grupos y familias</h3>
+        <p>Opciones de ejemplo para organizar una salida privada.</p>
+      </article>
+    </section>
+
+    <section class="experiences" id="experiencias" aria-labelledby="experiencias-title">
+      <div class="section-head">
+        <p class="over">Nuestras experiencias</p>
+        <h2 id="experiencias-title">Tres formas de salir al mar</h2>
+        <p class="lead">Compara duración, capacidad y qué incluye cada opción antes de elegir. Los detalles son ejemplos del mockup; el negocio los confirmará al reservar.</p>
+      </div>
+      <div class="exp-grid">
+        <article class="exp-card">
+          <img src="assets/nuevas/pescadeportiva.png" alt="Grupo de pescadores mostrando atunes y jureles capturados en la cubierta de una lancha" width="1821" height="864" loading="lazy" decoding="async">
+          <div class="exp-body">
+            <h3>Pesca deportiva</h3>
+            <p>Salida con capitán y equipo básico para buscar atún, dorado o marlín según la temporada.</p>
+            <dl class="trip-facts">
+              <div><dt>Duración</dt><dd>6 horas <span class="example-tag">ejemplo</span></dd></div>
+              <div><dt>Capacidad</dt><dd>Hasta 8 personas</dd></div>
+              <div><dt>Incluye</dt><dd>Equipo de pesca y chalecos</dd></div>
+            </dl>
+            <a class="card-cta" href="#reserva-formulario" data-experiencia="pesca">Reservar esta experiencia</a>
+          </div>
+        </article>
+        <article class="exp-card">
+          <img src="assets/ballena.png" alt="Ballena jorobada saltando del mar en una gran salpicadura, con la costa al fondo" width="1254" height="1254" loading="lazy" decoding="async">
+          <div class="exp-body">
+            <h3>Avistamiento de ballenas</h3>
+            <p>Recorrido de temporada para observar ballenas y otra vida marina, con guía a bordo.</p>
+            <dl class="trip-facts">
+              <div><dt>Duración</dt><dd>4 horas <span class="example-tag">ejemplo</span></dd></div>
+              <div><dt>Capacidad</dt><dd>Hasta 8 personas</dd></div>
+              <div><dt>Incluye</dt><dd>Chalecos y guía a bordo</dd></div>
+            </dl>
+            <a class="card-cta" href="#reserva-formulario" data-experiencia="ballenas">Reservar esta experiencia</a>
+          </div>
+        </article>
+        <article class="exp-card">
+          <img src="assets/nuevas/bahia.png" alt="Acantilados rocosos, arena y agua turquesa en la costa de la bahía" width="1254" height="1254" loading="lazy" decoding="async">
+          <div class="exp-body">
+            <h3>Paseo por la bahía</h3>
+            <p>Tour panorámico por la Bahía de Todos Santos, ideal para familias o grupos pequeños.</p>
+            <dl class="trip-facts">
+              <div><dt>Duración</dt><dd>2 horas <span class="example-tag">ejemplo</span></dd></div>
+              <div><dt>Capacidad</dt><dd>Hasta 6 personas</dd></div>
+              <div><dt>Incluye</dt><dd>Chalecos y recorrido guiado</dd></div>
+            </dl>
+            <a class="card-cta" href="#reserva-formulario" data-experiencia="bahia">Reservar esta experiencia</a>
+          </div>
+        </article>
+      </div>
+      <p class="fine">Ejemplos ilustrativos: duración, capacidad e inclusiones se confirmarán con el negocio. Este mockup no muestra disponibilidad real.</p>
+    </section>
+
+    <section class="fleet" id="flota" aria-labelledby="flota-title">
+      <div class="fleet-copy">
+        <p class="over">Nuestra flota</p>
+        <h2 id="flota-title">Embarcaciones para tu salida</h2>
+        <p>Dos opciones de ejemplo para pesca deportiva. Medidas, capacidad y equipo son datos ilustrativos pendientes de confirmar.</p>
+        <a class="outline" href="#experiencias">Comparar experiencias</a>
+      </div>
+      <div class="boats">
+        <article class="boat">
+          <img src="assets/nuevas/azteca3.png" alt="Embarcación Azteca III de Pila's Sportfishing" width="1254" height="1254" loading="lazy" decoding="async">
+          <div class="boat-body">
+            <h3>Azteca III</h3>
+            <dl class="trip-facts">
+              <div><dt>Eslora</dt><dd>36 pies (ejemplo)</dd></div>
+              <div><dt>Capacidad</dt><dd>Hasta 8 personas</dd></div>
+              <div><dt>A bordo</dt><dd>Equipo completo y baño</dd></div>
+            </dl>
+            <a class="card-cta" href="#reserva-formulario" data-experiencia="pesca">Reservar pesca</a>
+          </div>
+        </article>
+        <article class="boat">
+          <img src="assets/nuevas/azteca.png" alt="Embarcación Azteca al atardecer" width="1254" height="1254" loading="lazy" decoding="async">
+          <div class="boat-body">
+            <h3>Azteca</h3>
+            <dl class="trip-facts">
+              <div><dt>Eslora</dt><dd>32 pies (ejemplo)</dd></div>
+              <div><dt>Capacidad</dt><dd>Hasta 6 personas</dd></div>
+              <div><dt>A bordo</dt><dd>Equipo completo y baño</dd></div>
+            </dl>
+            <a class="card-cta" href="#reserva-formulario" data-experiencia="pesca">Reservar pesca</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery" id="galeria" aria-labelledby="galeria-title">
+      <div class="section-head">
+        <p class="over">Galería</p>
+        <h2 id="galeria-title">El mar de Ensenada</h2>
+        <p class="lead">Fotografías ilustrativas del destino y la actividad. No son imágenes de clientes ni de salidas verificadas.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="big">
+          <img src="assets/fishing-tuna.jpg" alt="Atún recién capturado en la cubierta de una lancha" width="280" height="159" loading="lazy" decoding="async">
+          <figcaption>Pesca de atún</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/whale.jpg" alt="Ballena cerca de la superficie del mar" width="300" height="159" loading="lazy" decoding="async">
+          <figcaption>Avistamiento de ballenas</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/fishing-sunset.jpg" alt="Atardecer sobre el mar durante una salida de pesca" width="300" height="156" loading="lazy" decoding="async">
+          <figcaption>Atardecer en la bahía</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/boat-sunset.jpg" alt="Embarcación navegando al atardecer" width="280" height="155" loading="lazy" decoding="async">
+          <figcaption>Salida al mar</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/coast-birds.jpg" alt="Aves sobre la costa rocosa de Ensenada" width="300" height="155" loading="lazy" decoding="async">
+          <figcaption>Costa de Ensenada</figcaption>
+        </figure>
+        <figure class="wide">
+          <img src="assets/tuna-underwater.jpg" alt="Atún nadando bajo la superficie del agua" width="280" height="171" loading="lazy" decoding="async">
+          <figcaption>Vida bajo el agua</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="story" id="nosotros" aria-labelledby="nosotros-title">
+      <img src="assets/ocean-sunset.jpg" alt="Atardecer sobre el océano frente a Ensenada" width="300" height="171" loading="lazy" decoding="async">
+      <div class="story-copy">
+        <p class="over">Sobre Pila's Sportfishing</p>
+        <h2 id="nosotros-title">Una operación local en Ensenada</h2>
+        <p>La identidad de Pila's Sportfishing nace en la Bahía de Todos Santos: salidas al mar, tripulación local y experiencias para familias, grupos y pescadores.</p>
+        <p class="fine">Texto de presentación y datos de ejemplo para esta demostración. No representa una verificación de servicios, precios o disponibilidad.</p>
+        <a class="outline dark" href="#reserva">Planear una salida</a>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserva" aria-labelledby="reserva-title">
+      <div class="reserve-inner">
+        <div class="reserve-head">
+          <p class="over">Reserva de demostración</p>
+          <h2 id="reserva-title">Arma tu salida de ejemplo</h2>
+          <p class="lead">Elige experiencia, fecha y personas; aquí mismo verás un resumen de ejemplo. No se envía nada ni se reserva ningún lugar.</p>
+          <details class="simulator" id="reserva-formulario">
+            <summary>Simular una salida</summary>
+            <div class="simulator-body">
+              <p class="fine simulator-fallback" id="reserva-aviso">Este simulador necesita JavaScript. Si no está disponible, no se envía nada ni se reserva ningún lugar.</p>
+              <p class="selection-note" id="reserva-eleccion" hidden>Puedes cambiar la experiencia en el formulario.</p>
+              <form id="form-reserva" novalidate hidden>
+                <div class="field">
+                  <label for="experiencia">Experiencia</label>
+                  <select id="experiencia" required aria-describedby="error-experiencia" disabled>
+                    <option value="">Elige una experiencia</option>
+                    <option value="pesca">Pesca deportiva</option>
+                    <option value="ballenas">Avistamiento de ballenas</option>
+                    <option value="bahia">Paseo por la bahía</option>
+                  </select>
+                  <p class="field-error" id="error-experiencia" hidden></p>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="fecha">Fecha de salida</label>
+                    <input id="fecha" type="date" required aria-describedby="error-fecha fecha-ayuda" disabled>
+                    <p class="form-hint" id="fecha-ayuda">Fecha de ejemplo; no se comprueba disponibilidad.</p>
+                    <p class="field-error" id="error-fecha" hidden></p>
+                  </div>
+                  <div class="field">
+                    <label for="personas">Personas</label>
+                    <input id="personas" type="number" inputmode="numeric" min="1" max="8" step="1" required aria-describedby="error-personas personas-ayuda" disabled>
+                    <p class="form-hint" id="personas-ayuda">Entre 1 y 8; el cupo depende de la experiencia.</p>
+                    <p class="field-error" id="error-personas" hidden></p>
+                  </div>
+                </div>
+                <button class="orange" id="reserva-submit" type="submit" disabled>Ver resumen de la simulación</button>
+                <p class="fine">No pedimos nombre, teléfono ni correo. No se envía ni se guarda información.</p>
+              </form>
+              <noscript>
+                <p class="fine">JavaScript está desactivado: la simulación no está disponible. Puedes seguir navegando y consultar las experiencias.</p>
+              </noscript>
+              <div class="result" id="resultado" role="status" aria-live="polite" tabindex="-1" hidden>
+                <p class="over">Resumen de la simulación</p>
+                <h3>Simulación — nada enviado, nada reservado</h3>
+                <dl class="result-facts">
+                  <div><dt>Experiencia</dt><dd id="resumen-experiencia">—</dd></div>
+                  <div><dt>Fecha</dt><dd id="resumen-fecha">—</dd></div>
+                  <div><dt>Personas</dt><dd id="resumen-personas">—</dd></div>
+                </dl>
+                <p>Este es un sitio de demostración: no se envió nada, no se reservó ningún lugar y no se guardaron tus datos.</p>
+              </div>
+            </div>
+          </details>
+        </div>
+        <div class="practical">
+          <h3>Antes de salir</h3>
+          <ul>
+            <li><strong>Punto de salida:</strong> Bahía de Todos Santos, Ensenada, B.C. La marina exacta está por confirmar con el negocio.</li>
+            <li><strong>Horario:</strong> la hora de salida la confirma el capitán; este mockup no muestra horarios en vivo.</li>
+            <li><strong>Clima:</strong> revisa viento y oleaje el día anterior. La salida puede reprogramarse por condiciones del mar.</li>
+            <li><strong>Llegada:</strong> llega con anticipación para el registro; el negocio confirmará la hora.</li>
+          </ul>
+          <p class="fine">Información práctica de ejemplo. Este mockup no consulta clima, mareas ni disponibilidad real.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div class="footer-brand">
+      <img class="logo" src="assets/nuevas/logo.png" alt="Pila's Sportfishing — Ensenada, B.C." width="2014" height="780">
+      <p>Sitio de demostración (mockup). No procesa reservas, pagos ni datos personales.</p>
+    </div>
+    <div class="footer-contact">
+      <h2>Contacto</h2>
+      <p>Escríbenos por WhatsApp para resolver dudas sobre las experiencias.</p>
+      <a class="wa-button" href="https://wa.me/526461718348">
+        <svg class="wa-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        <span>Escríbenos por WhatsApp</span>
+      </a>
+    </div>
+    <div class="footer-location">
+      <h2>Ubicación</h2>
+      <p>Ensenada, Baja California</p>
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3388.676688077773!2d-116.62699152352307!3d31.861012074059076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d8938e4f56db17%3A0x79ac1f1523dc3047!2sPila's%20Sportfishing!5e0!3m2!1ses-419!2smx!4v1796474560157!5m2!1ses-419!2smx"
+          width="600"
+          height="450"
+          title="Ubicación de Pila's Sportfishing en Ensenada, Baja California"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+    <nav class="footer-social" aria-label="Redes sociales">
+      <h2>Redes sociales</h2>
+      <ul>
+        <li><a href="https://www.facebook.com/PilasSportFishing/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.instagram.com/pilassportfishing/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.youtube.com/watch?v=Cqds8PgKJ40" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      </ul>
+    </nav>
+    <nav class="footer-nav" aria-label="Navegación del pie">
+      <h2>Secciones</h2>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#experiencias">Experiencias</a></li>
+        <li><a href="#flota">Flota</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#reserva">Reserva</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+      </ul>
+    </nav>
+    <p class="copy"><span>© 2026 Pila's Sportfishing.</span><span>Fotografías ilustrativas.</span></p>
+  </footer>
+</body>
+</html>
